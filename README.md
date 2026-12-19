@@ -16,6 +16,8 @@ JRiver / Convolver. Les réglages rePhase s'importent directement.
 
 Windows 10 ou 11, 64 bits. Toutes les versions et leurs nouveautés : [page des versions](../../releases).
 
+📖 **Manuel d'utilisation (PDF)** : [français](docs/DspFirImpulse-Manuel-FR.pdf) · [English](docs/DspFirImpulse-User-manual-EN.pdf)
+
 ## Installer
 
 1. Double-cliquez `DspFirImpulse-Setup.exe` et suivez l'assistant (aucun droit
@@ -47,5 +49,5 @@ un don est possible avec le bouton **Sponsor** en haut de cette page ou depuis l
 **Phase linearization, equalization and FIR filter generation for loudspeakers.** Created by Jimmy THOMAS.
 [Download for Windows](../../releases/latest/download/DspFirImpulse-Setup.exe) (Windows 10/11,
 64-bit). Run the setup and follow the wizard; if SmartScreen warns, click *More info* ›
-*Run anyway*. The user manual is in the **Help** menu (F1). DspFirImpulse is free; donations
+*Run anyway*. The user manual is in the **Help** menu (F1) and as a [PDF](docs/DspFirImpulse-User-manual-EN.pdf). DspFirImpulse is free; donations
 are welcome through the **Sponsor** button.
