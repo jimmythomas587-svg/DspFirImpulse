@@ -1,1 +1,3 @@
-
+# Bouton « Sponsor » du dépôt public : lien de don PayPal
+# (le même que DONATE_URL dans dspfirimpulse/core/model.py).
+custom: ["https://paypal.me/DspFirImpulse"]
