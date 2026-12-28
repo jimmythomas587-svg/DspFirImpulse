@@ -1,53 +1,52 @@
 # DspFirImpulse
 
-Créé par **Jimmy THOMAS**
+Created by **Jimmy THOMAS**
 
-**Linéarisation de phase, égalisation et génération de filtres FIR pour haut-parleurs.**
+**Phase linearization, equalization and FIR filter generation for loudspeakers.**
 
-DspFirImpulse produit les fichiers d'impulsion (filtres FIR) d'un convolueur : JRiver Media
-Center, Roon, Equalizer APO, CamillaDSP, BruteFIR… Un projet contient un onglet par
-haut-parleur : filtres de voie, égalisation, linéarisation de phase, courbes cibles,
-égalisation automatique à partir d'une mesure (REW…), fichiers de configuration
-JRiver / Convolver. Les réglages rePhase s'importent directement.
+DspFirImpulse produces the impulse files (FIR filters) used by a convolver: JRiver Media
+Center, Roon, Equalizer APO, CamillaDSP, BruteFIR… A project has one tab per driver:
+crossover filters, equalization, phase linearization, target curves, automatic
+equalization from a measurement (REW…), JRiver / Convolver configuration files. rePhase
+settings can be imported directly. The interface is available in English and French.
 
-## Télécharger
+## Download
 
-### [⬇ Télécharger DspFirImpulse pour Windows](../../releases/latest/download/DspFirImpulse-Setup.exe)
+### [⬇ Download DspFirImpulse for Windows](../../releases/latest/download/DspFirImpulse-Setup.exe)
 
-Windows 10 (version 1809 ou plus récente) ou 11, 64 bits. Toutes les versions et leurs nouveautés : [page des versions](../../releases).
+Windows 10 (version 1809 or later) or 11, 64-bit. All versions and what's new in each: [releases page](../../releases).
 
-📖 **Manuel d'utilisation (PDF)** : [français](docs/DspFirImpulse-Manuel-FR.pdf) · [English](docs/DspFirImpulse-User-manual-EN.pdf)
+📖 **User manual (PDF)**: [English](docs/DspFirImpulse-User-manual-EN.pdf) · [français](docs/DspFirImpulse-Manuel-FR.pdf)
 
-## Installer
+## Install
 
-1. Double-cliquez `DspFirImpulse-Setup.exe` et suivez l'assistant (aucun droit
-   administrateur nécessaire).
-2. Si Windows affiche « Windows a protégé votre ordinateur » : cliquez
-   **Informations complémentaires**, puis **Exécuter quand même** (le programme n'est
-   pas signé numériquement, ce qui est courant pour un logiciel gratuit).
-3. Lancez DspFirImpulse depuis le raccourci du bureau. Le manuel d'utilisation est dans
-   le menu **Aide** (F1).
+1. Double-click `DspFirImpulse-Setup.exe` and follow the wizard (no administrator rights
+   needed).
+2. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**
+   (the program is not digitally signed, which is common for free software).
+3. Start DspFirImpulse from the desktop shortcut. The user manual is in the **Help** menu
+   (F1).
 
-Une nouvelle version s'installe par-dessus la précédente ; les projets sont conservés.
-Désinstallation : Paramètres Windows › Applications.
+A new version installs over the previous one; your projects are kept.
+To uninstall: Windows Settings › Apps.
 
-## Soutenir le projet
+## Support the project
 
-DspFirImpulse est gratuit. Si vous l'utilisez et souhaitez soutenir son développement,
-un don est possible avec le bouton **Sponsor** en haut de cette page ou depuis le menu
-**Aide › Soutenir le projet** de l'application. Merci !
+DspFirImpulse is free. If you use it and would like to support its development, you can
+donate with the **Sponsor** button at the top of this page or from the **Help** menu of
+the application. Thank you!
 
-## Conditions
+## Terms
 
-© 2026 Jimmy THOMAS. Logiciel gratuit, fourni sans aucune garantie. DspFirImpulse s'inspire de rePhase
-(Thomas Drugeon) ; c'est un logiciel distinct, écrit à partir de zéro.
+© 2026 Jimmy THOMAS. Freeware, provided without any warranty. DspFirImpulse is
+inspired by rePhase (Thomas Drugeon); it is a separate program, written from scratch.
 
 ---
 
-### English
+### Français
 
-**Phase linearization, equalization and FIR filter generation for loudspeakers.** Created by Jimmy THOMAS.
-[Download for Windows](../../releases/latest/download/DspFirImpulse-Setup.exe) (Windows 10 version 1809 or later, or 11,
-64-bit). Run the setup and follow the wizard; if SmartScreen warns, click *More info* ›
-*Run anyway*. The user manual is in the **Help** menu (F1) and as a [PDF](docs/DspFirImpulse-User-manual-EN.pdf). DspFirImpulse is free; donations
-are welcome through the **Sponsor** button.
+**Linéarisation de phase, égalisation et génération de filtres FIR pour haut-parleurs.**
+[Télécharger pour Windows](../../releases/latest/download/DspFirImpulse-Setup.exe) (Windows 10 version 1809 ou plus récente, ou 11,
+64 bits). Lancez le setup et suivez l'assistant ; si Windows affiche un avertissement, cliquez
+*Informations complémentaires* › *Exécuter quand même*. Le logiciel et son
+[manuel (PDF)](docs/DspFirImpulse-Manuel-FR.pdf) existent en français.
