@@ -14,11 +14,19 @@ settings can be imported directly. The interface is available in English and Fre
 
 ### [⬇ Download DspFirImpulse for Windows](../../releases/latest/download/DspFirImpulse-Setup.exe)
 
-Windows 10 (version 1809 or later) or 11, 64-bit. All versions and what's new in each: [releases page](../../releases).
+Windows 10 (version 1809 or later) or 11, 64-bit.
+
+### [⬇ Download DspFirImpulse for Mac](../../releases/latest/download/DspFirImpulse-Mac.dmg)
+
+Apple Silicon (M1 or later), macOS 14.4 or later. Intel Macs are not supported.
+
+All versions and what's new in each: [releases page](../../releases).
 
 📖 **User manual (PDF)**: [English](docs/DspFirImpulse-User-manual-EN.pdf) · [français](docs/DspFirImpulse-Manuel-FR.pdf)
 
 ## Install
+
+### Windows
 
 1. Double-click `DspFirImpulse-Setup.exe` and follow the wizard (no administrator rights
    needed).
@@ -29,6 +37,13 @@ Windows 10 (version 1809 or later) or 11, 64-bit. All versions and what's new in
 
 A new version installs over the previous one; your projects are kept.
 To uninstall: Windows Settings › Apps.
+
+### Mac
+
+1. Open `DspFirImpulse-Mac.dmg` and drag DspFirImpulse to **Applications**.
+2. Start it. macOS blocks the first launch because the program is not notarized by Apple:
+   click **Done**, then go to **System Settings › Privacy & Security** and click
+   **Open Anyway**.
 
 ## Support the project
 
@@ -47,6 +62,8 @@ inspired by rePhase (Thomas Drugeon); it is a separate program, written from scr
 
 **Linéarisation de phase, égalisation et génération de filtres FIR pour haut-parleurs.**
 [Télécharger pour Windows](../../releases/latest/download/DspFirImpulse-Setup.exe) (Windows 10 version 1809 ou plus récente, ou 11,
-64 bits). Lancez le setup et suivez l'assistant ; si Windows affiche un avertissement, cliquez
-*Informations complémentaires* › *Exécuter quand même*. Le logiciel et son
+64 bits) ou [pour Mac](../../releases/latest/download/DspFirImpulse-Mac.dmg) (puce Apple, macOS 14.4 ou plus
+récent). Sous Windows, lancez le setup et suivez l'assistant ; si Windows affiche un avertissement, cliquez
+*Informations complémentaires* › *Exécuter quand même*. Sur Mac, glissez l'application dans
+Applications puis autorisez-la dans *Réglages Système* › *Confidentialité et sécurité*. Le logiciel et son
 [manuel (PDF)](docs/DspFirImpulse-Manuel-FR.pdf) existent en français.
